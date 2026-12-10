@@ -50,11 +50,12 @@ h1 {
 
 .links {
     display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
     margin-top: 20px;
-    font-size: 0.85rem;
+    font-size: 0.8rem;
+    white-space: nowrap;
 }
 
 button {
@@ -65,15 +66,28 @@ button {
 }
 
 .links a,
-.links button,
 dialog button {
     padding: 8px 12px;
     border: 1px solid #3a3a3a;
     border-radius: 6px;
 }
 
-.links a:hover,
-.links button:hover,
+.links a {
+    padding: 8px 7px;
+}
+
+#contacts-open {
+    padding: 8px 0;
+    border: none;
+    font-style: italic;
+    text-decoration: underline;
+}
+
+#contacts-open:hover {
+    color: #ff383c;
+}
+
+.links a[href]:hover,
 dialog button:hover,
 .card:hover {
     border-color: #ff383c;
@@ -116,7 +130,9 @@ dialog input {
 }
 
 #contacts-warning {
+    flex-basis: 100%;
     margin: 0;
+    white-space: normal;
     color: #ff383c;
 }
 
