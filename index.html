@@ -1,11 +1,86 @@
 <!DOCTYPE HTML>
 <html lang="ru">
-<head class="top-banner">
+<head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="sudocxer: C++, электроника, Mathin и снег.">
     <title>sudocxer</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:wght@400;700&display=swap">
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body class="page">
-    <img class="top-banner" src="assets/images/naoti.svg" alt="Banner">
+    <img class="top-banner" src="assets/images/naoti.svg" alt="NO AI on the Internet">
+
+    <header class="profile">
+        <img class="avatar" src="https://github.com/sudocxer.png?size=240" alt="аватар sudocxer">
+        <div>
+            <h1>sudocxer</h1>
+            <p>интернет-обитатель. C++, электроника и снег.</p>
+        </div>
+    </header>
+
+    <nav class="links">
+        <p id="contacts-warning" hidden>Только для общения. Спам и рекламные рассылки строго запрещены.</p>
+        <button type="button" class="contact-open">tg: <i>скрыто (показать)</i></button>
+        <a id="tg-link" hidden></a>
+        <button type="button" class="contact-open">почта: <i>скрыто (показать)</i></button>
+        <a id="mail-link" hidden></a>
+    </nav>
+
+    <dialog id="contacts-dialog" aria-labelledby="contacts-title">
+        <h2 id="contacts-title">// прежде чем написать</h2>
+        <p>Автор оставляет эти контакты только для общения и обсуждений.</p>
+        <p>Спам, рассылки и реклама строго запрещены. Не добавляйте контакты в базы и списки рассылок.</p>
+        <label>
+            <input type="checkbox" id="contacts-agree" autocomplete="off">
+            <span>Согласен и принимаю условие</span>
+        </label>
+        <form method="dialog">
+            <button id="contacts-action">закрыть</button>
+        </form>
+    </dialog>
+
+    <main>
+        <section>
+            <h2>// обо мне</h2>
+            <p>Привет! Мне 20, учусь в универе на программиста. Обитаю в интернете, тут в основном и общаюсь. Сам зимний, поэтому снег люблю отдельно.</p>
+        </section>
+
+        <section>
+            <h2>// стек</h2>
+            <dl>
+                <dt>C++</dt><dd>любимый язык</dd>
+                <dt>железо</dt><dd>люблю разбираться в электронике</dd>
+                <dt>Claude</dt><dd>моя правая рука</dd>
+            </dl>
+        </section>
+
+        <section>
+            <h2>// сейчас</h2>
+            <ul>
+                <li>пилю свой первый коммерческий продукт</li>
+                <li>заново учу физику и математику ради Mathin</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>// дальше</h2>
+            <ul>
+                <li>свой портативный ПК на ESP32-P4, со своей ОС и всем остальным</li>
+                <li>Rust: мой ровесник, пора знакомиться</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>// проект</h2>
+            <a class="card" href="https://gxora.com/mathin/">
+                <strong>Mathin</strong> <span class="badge">в работе</span>
+                <p>Программа для школьников, в которой над учёбой работают вместе с ИИ.</p>
+            </a>
+            <p><a class="site" href="https://gxora.com">gxora.com →</a></p>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
 </body>
 </html>
