@@ -149,6 +149,10 @@ h1 {
     white-space: nowrap;
 }
 
+section .links {
+    margin-top: 0;
+}
+
 .inline {
     color: #fff;
     text-decoration: underline #ff383c;
