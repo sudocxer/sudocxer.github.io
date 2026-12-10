@@ -6,11 +6,13 @@ const openButton = document.getElementById("contacts-open");
 openButton.addEventListener("click", () => dialog.showModal());
 
 agree.addEventListener("change", () => {
-    action.textContent = agree.checked ? "принять" : "закрыть";
+    action.dataset.i18n = agree.checked ? "accept" : "close";
+    action.textContent = t(action.dataset.i18n);
 });
 
 function reveal(id, text, href) {
     const link = document.getElementById(id);
+    link.removeAttribute("data-i18n");
     link.textContent = text;
     link.href = href;
 }

@@ -6,80 +6,93 @@
     <meta name="description" content="sudocxer: C++, электроника, Mathin и снег.">
     <title>sudocxer</title>
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cascadia+Mono:wght@400;700&display=swap">
-    <link rel="stylesheet" href="css/style.css?v=3">
+    <link rel="stylesheet" href="css/style.css?v=4">
 </head>
 <body class="page">
     <img class="top-banner" src="assets/images/naoti.svg" alt="NO AI on the Internet">
 
     <header class="profile">
-        <img class="avatar" src="https://github.com/sudocxer.png?size=240" alt="аватар sudocxer">
+        <img class="avatar" src="https://github.com/sudocxer.png?size=240" alt="sudocxer">
         <div>
-            <h1>sudocxer</h1>
-            <p>интернет-обитатель. плюсер, электроник. снег&nbsp;+вайб.</p>
+            <div class="name-row">
+                <h1>sudocxer</h1>
+                <div class="lang-switch">
+                    <button type="button" data-lang="ru" aria-pressed="true">ru</button>
+                    <span aria-hidden="true">/</span>
+                    <button type="button" data-lang="en" aria-pressed="false">en</button>
+                </div>
+            </div>
+            <p data-i18n="tagline">интернет-обитатель. плюсер, электроник. снег&nbsp;+вайб.</p>
         </div>
     </header>
 
     <nav class="links">
-        <p id="contacts-warning" hidden>Только для общения. Спам и рекламные рассылки строго запрещены.</p>
-        <a id="tg-link">tg: (скрыто)</a>
-        <a id="mail-link">mail: (скрыто)</a>
-        <button type="button" id="contacts-open">показать</button>
+        <p id="contacts-warning" hidden data-i18n="warning">Только для общения. Спам и рекламные рассылки строго запрещены.</p>
+        <a id="tg-link" data-i18n="tgHidden">tg: (скрыто)</a>
+        <a id="mail-link" data-i18n="mailHidden">mail: (скрыто)</a>
+        <button type="button" id="contacts-open" data-i18n="show">показать</button>
     </nav>
 
     <dialog id="contacts-dialog" aria-labelledby="contacts-title">
-        <h2 id="contacts-title">// прежде чем написать</h2>
-        <p>Автор оставляет эти контакты только для общения и обсуждений.</p>
-        <p>Спам, рассылки и реклама строго запрещены. Не добавляйте контакты в базы и списки рассылок.</p>
+        <h2 id="contacts-title" data-i18n="dialogTitle">// прежде чем написать</h2>
+        <p data-i18n="dialogOnly">Автор оставляет эти контакты только для общения и обсуждений.</p>
+        <p data-i18n="dialogSpam">Спам, рассылки и реклама строго запрещены. Не добавляйте контакты в базы и списки рассылок.</p>
         <label>
             <input type="checkbox" id="contacts-agree" autocomplete="off">
-            <span>Согласен и принимаю условие</span>
+            <span data-i18n="dialogAgree">Согласен и принимаю условие</span>
         </label>
         <form method="dialog">
-            <button id="contacts-action">закрыть</button>
+            <button id="contacts-action" data-i18n="close">закрыть</button>
         </form>
     </dialog>
 
     <main>
         <section>
-            <h2>// обо мне</h2>
-            <p>Привет! Мне 20, учусь в универе на программиста. Обитаю в интернете, тут в основном и общаюсь. Сам зимний, поэтому снег люблю отдельно. Мой щп-канал: <a class="inline" href="https://t.me/rightsocks">Правый Носок</a>.</p>
+            <h2 data-i18n="aboutTitle">// обо мне</h2>
+            <p><span data-i18n="aboutText">Привет! Мне 20, учусь в универе на программиста. Обитаю в интернете, тут в основном и общаюсь. Сам зимний, поэтому снег люблю отдельно. Мой щп-канал:</span> <a class="inline" href="https://t.me/rightsocks">Правый Носок</a>.</p>
         </section>
 
         <section>
-            <h2>// стек</h2>
+            <h2 data-i18n="stackTitle">// стек</h2>
             <dl>
-                <dt>C++</dt><dd>любимый язык</dd>
-                <dt>железо</dt><dd>люблю разбираться в электронике</dd>
-                <dt>Claude</dt><dd>моя правая рука</dd>
+                <dt>C++</dt><dd data-i18n="stackCpp">любимый язык</dd>
+                <dt data-i18n="hardware">железо</dt><dd data-i18n="stackHardware">люблю разбираться в электронике</dd>
+                <dt>Claude</dt><dd data-i18n="stackClaude">моя правая рука</dd>
             </dl>
         </section>
 
         <section>
-            <h2>// сейчас</h2>
+            <h2 data-i18n="nowTitle">// сейчас</h2>
             <ul>
-                <li>строю свою будущую компанию <a class="inline" href="https://gxora.com">GXora</a></li>
-                <li>пилю свой первый коммерческий продукт</li>
-                <li>заново учу физику и математику ради Mathin</li>
+                <li><span data-i18n="nowCompany">строю свою будущую компанию</span> <a class="inline" href="https://gxora.com">GXora</a></li>
+                <li data-i18n="nowProduct">пилю свой первый коммерческий продукт</li>
+                <li data-i18n="nowStudy">заново учу физику и математику ради Mathin</li>
             </ul>
         </section>
 
         <section>
-            <h2>// дальше</h2>
+            <h2 data-i18n="nextTitle">// дальше</h2>
             <ul>
-                <li>свой портативный ПК на ESP32-P4, со своей ОС и всем остальным</li>
-                <li>Rust: мой ровесник, пора знакомиться</li>
+                <li data-i18n="nextPc">свой портативный ПК на ESP32-P4, со своей ОС и всем остальным</li>
+                <li data-i18n="nextRust">Rust: мой ровесник, пора знакомиться</li>
             </ul>
         </section>
 
         <section>
-            <h2>// проект</h2>
+            <h2 data-i18n="projectTitle">// проект</h2>
             <a class="card" href="https://gxora.com/mathin/">
-                <strong>Mathin</strong> <span class="badge">в работе</span>
-                <p>Программа для школьников, в которой над учёбой работают вместе с ИИ.</p>
+                <strong>Mathin</strong> <span class="badge" data-i18n="projectStatus">в работе</span>
+                <p data-i18n="projectText">Программа для школьников, в которой над учёбой работают вместе с ИИ.</p>
             </a>
+        </section>
+
+        <section>
+            <h2 data-i18n="blogTitle">// блог</h2>
+            <a class="card" href="blog/" data-i18n="blogOpen">читать записи →</a>
         </section>
     </main>
 
-    <script src="js/script.js?v=2"></script>
+    <script src="js/lang.js?v=1"></script>
+    <script src="js/script.js?v=3"></script>
 </body>
 </html>
