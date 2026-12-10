@@ -58,6 +58,11 @@ h1 {
     white-space: nowrap;
 }
 
+.inline {
+    color: #fff;
+    text-decoration: underline #ff383c;
+}
+
 button {
     font: inherit;
     color: inherit;
