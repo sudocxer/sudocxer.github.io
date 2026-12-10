@@ -348,9 +348,68 @@ section .card + p {
     color: #fff;
 }
 
-.post p {
-    white-space: pre-line;
+.body {
     font-size: 0.9rem;
+    overflow-wrap: break-word;
+}
+
+.body > * + * {
+    margin-top: 10px;
+}
+
+.body .plain {
+    white-space: pre-wrap;
+}
+
+.body a {
+    color: #fff;
+    text-decoration: underline #ff383c;
+}
+
+.body img {
+    display: block;
+    max-width: 100%;
+    border-radius: 6px;
+}
+
+.body ol {
+    padding-left: 3ch;
+}
+
+.body ol li {
+    padding-left: 0;
+}
+
+.body ol li::before {
+    content: none;
+}
+
+.body blockquote {
+    margin-left: 0;
+    margin-right: 0;
+    padding-left: 12px;
+    border-left: 2px solid #ff383c;
+    color: #a0a0a0;
+}
+
+.body code {
+    font-family: inherit;
+    background-color: #1e1e1e;
+    border-radius: 4px;
+    padding: 1px 5px;
+}
+
+.body pre {
+    overflow-x: auto;
+    padding: 12px;
+    background-color: #1e1e1e;
+    border-radius: 6px;
+    font-family: inherit;
+    font-size: 0.8rem;
+}
+
+.body pre code {
+    padding: 0;
 }
 
 .empty {
